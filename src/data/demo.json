@@ -1,0 +1,41 @@
+{
+  "projects": [
+    {
+      "id": "linden-court",
+      "name": "Linden Court",
+      "location": "Riverside District",
+      "summary": "Six apartments over three floors, each with a south-facing balcony.",
+      "currency": "EUR",
+      "spin": { "baseUrl": "/projects/linden-court/spin", "frames": 72, "width": 1920, "height": 1080 },
+      "interior": { "baseUrl": "/projects/linden-court/interior", "label": "Living room, type B" }
+    },
+    {
+      "id": "harbor-view",
+      "name": "Harbor View",
+      "location": "Old Harbor",
+      "summary": "Eight apartments over four floors, shown at dusk.",
+      "currency": "EUR",
+      "spin": { "baseUrl": "/projects/harbor-view/spin", "frames": 72, "width": 1920, "height": 1080 }
+    }
+  ],
+  "units": {
+    "linden-court": [
+      { "id": "1A", "floor": 1, "bedrooms": 2, "areaM2": 78, "price": 385000, "status": "sold" },
+      { "id": "1B", "floor": 1, "bedrooms": 3, "areaM2": 96, "price": 445000, "status": "available" },
+      { "id": "2A", "floor": 2, "bedrooms": 2, "areaM2": 78, "price": 395000, "status": "reserved" },
+      { "id": "2B", "floor": 2, "bedrooms": 3, "areaM2": 96, "price": 459000, "status": "available" },
+      { "id": "3A", "floor": 3, "bedrooms": 2, "areaM2": 80, "price": 419000, "status": "available" },
+      { "id": "3B", "floor": 3, "bedrooms": 3, "areaM2": 98, "price": 489000, "status": "sold" }
+    ],
+    "harbor-view": [
+      { "id": "1A", "floor": 1, "bedrooms": 1, "areaM2": 58, "price": 299000, "status": "sold" },
+      { "id": "1B", "floor": 1, "bedrooms": 2, "areaM2": 74, "price": 349000, "status": "sold" },
+      { "id": "2A", "floor": 2, "bedrooms": 1, "areaM2": 58, "price": 309000, "status": "available" },
+      { "id": "2B", "floor": 2, "bedrooms": 2, "areaM2": 74, "price": 359000, "status": "reserved" },
+      { "id": "3A", "floor": 3, "bedrooms": 2, "areaM2": 76, "price": 379000, "status": "available" },
+      { "id": "3B", "floor": 3, "bedrooms": 2, "areaM2": 76, "price": 384000, "status": "available" },
+      { "id": "4A", "floor": 4, "bedrooms": 3, "areaM2": 102, "price": 529000, "status": "reserved" },
+      { "id": "4B", "floor": 4, "bedrooms": 3, "areaM2": 104, "price": 545000, "status": "available" }
+    ]
+  }
+}

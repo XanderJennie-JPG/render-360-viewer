@@ -1,0 +1,28 @@
+{
+  "name": "render-360-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "360° viewer for architectural renders: drag-to-spin exteriors with unit hotspots, interior panoramas without WebGL, live unit status and enquiries through a CRM REST API.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "render": "sh scripts/render-all.sh"
+  },
+  "dependencies": {
+    "next": "16.3.5",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}
